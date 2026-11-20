@@ -18,12 +18,6 @@ a {
   text-decoration: none;
 }
 
-
-#myWorkProjectScreenshot {
-    width: 100px;
-    height: auto;
-}
-
 /* Header */
 
 .aboutMe {
@@ -106,3 +100,50 @@ a {
                 transform: scale(0.8);
             }
 
+@media (min-width: 0px) and (max-width: 699px) {
+    .aboutMe {
+        display: flex;
+        flex-direction: column;
+        /* align-items: center; */
+    }
+
+    #name {
+        position: absolute;
+
+        left: 50%;
+        top: 100%;
+        transform: translateX(-50%) translateY(-100%);
+
+        color: white;
+        letter-spacing: 0;
+
+        white-space: nowrap;
+        }
+
+    .aboutMePicture {
+       justify-content: center; 
+    }
+
+    .aboutMeWrapper {
+        padding: 1rem;
+
+        max-width: 320px;
+        min-width: 10px;
+    }
+    .aboutMeWrapper > p {
+        text-align: justify;
+    }
+    #description {
+        justify-self: center;
+    }
+    .aboutMeLinks {
+        justify-self: center;
+    }
+
+    #aboutMeIMG {
+            max-width: 320px;
+            min-width: 10px;
+
+            box-shadow: none;
+        }
+}
