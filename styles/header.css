@@ -101,10 +101,8 @@
   transform: scale(0.9);
 }
 
+
 @media (max-width: 666px) {
-  html {
-    padding: 0;
-  }
 
   .wrapper {
     flex-direction: column;
@@ -140,11 +138,9 @@
   }
 }
 
-@media (max-width: 1000px) and (min-width: 667px) {
-  html {
-    padding: 0;
-  }
 
+
+@media (max-width: 1000px) and (min-width: 667px) {
   .wrapper {
     position: relative;
     display: block;

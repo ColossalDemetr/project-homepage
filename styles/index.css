@@ -11,7 +11,7 @@
 }
 
 html {
-  background-color: rgb(203, 220, 235);
+  background: aliceblue;
   padding: 0 22vw;
 }
 
@@ -24,4 +24,10 @@ body {
 
 a {
   text-decoration: none;
+}
+
+@media (max-width: 1700px) {
+  html {
+    padding: 0;
+  }
 }
