@@ -7,143 +7,21 @@
 }
 
 :root {
-    --accent-color: rgb(194, 226, 255)
+    --accent-color: rgb(130, 163, 194)
+}
+
+html {
+  background-color: rgb(203, 220, 235);
+  padding: 0 22vw;
 }
 
 body {
   min-height: 100vh;
+  
+  background-color: white;
 }
+
 
 a {
   text-decoration: none;
-}
-
-/* Header */
-
-.aboutMe {
-    /* border: 2px solid red; */
-    padding: 3rem;
-    position: relative;
-
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-
-}
-
-.aboutMe::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgb(194, 226, 255);
-
-    clip-path: polygon(0 0, 100% 0, 100% 65%, 0 100%);
-    z-index: -1;
-}
-
-    .aboutMePicture {
-        display: flex;
-        justify-self: flex-end;
-        position: relative;
-    }
-
-        #name {
-        position: absolute;
-
-        left: 50%;
-        top: 100%;
-        transform: translateX(-50%) translateY(-100%);
-
-        color: white;
-        letter-spacing: 3px;
-        }
-
-        #aboutMeIMG {
-            max-width: 450px;
-            height: auto;
-            border-radius: 3px 0 0 3px;
-
-            box-shadow: -10px 10px 30px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        
-
-    .aboutMeWrapper {
-        align-self: center;
-        background-color: white;
-        border-radius: 0 3px 3px 0;
-        padding: 2rem 2rem 1rem 1rem;
-
-        box-shadow: 3px 3px 20px 10px rgba(0, 0, 0, 0.3);
-    }
-
-        .aboutMeLinks {
-            margin-top: 1rem;
-
-            justify-self: end;
-        }
-
-        .aboutMeSocials {
-            width: 30px;
-            height: auto;
-
-            transition: transform 200ms ease-out, fill 100ms;
-        }
-
-            .aboutMeSocials:hover {
-                transform: scale(1.2);
-                fill: var(--accent-color);
-            }
-            .aboutMeSocials:active {
-                transform: scale(0.8);
-            }
-
-@media (min-width: 0px) and (max-width: 699px) {
-    .aboutMe {
-        display: flex;
-        flex-direction: column;
-        /* align-items: center; */
-    }
-
-    #name {
-        position: absolute;
-
-        left: 50%;
-        top: 100%;
-        transform: translateX(-50%) translateY(-100%);
-
-        color: white;
-        letter-spacing: 0;
-
-        white-space: nowrap;
-        }
-
-    .aboutMePicture {
-       justify-content: center; 
-    }
-
-    .aboutMeWrapper {
-        padding: 1rem;
-
-        max-width: 320px;
-        min-width: 10px;
-    }
-    .aboutMeWrapper > p {
-        text-align: justify;
-    }
-    #description {
-        justify-self: center;
-    }
-    .aboutMeLinks {
-        justify-self: center;
-    }
-
-    #aboutMeIMG {
-            max-width: 320px;
-            min-width: 10px;
-
-            box-shadow: none;
-        }
 }
