@@ -1,0 +1,132 @@
+.footer {
+    background-color: var(--accent-color);
+
+    display: grid;
+    grid-template-columns: 3fr 6fr;
+    padding: 4rem;
+}
+
+.footerSocials svg {
+    width: 60px;
+}
+
+.footerContactSVG {
+    width: 25px;
+}
+
+.footerRightSide {
+    display: flex;
+    justify-content: center;
+}
+
+.footerIMG {
+    max-width: 100%;
+
+    aspect-ratio: 10/5;
+    object-fit: cover;
+    object-position: 50% 40%;
+
+
+    border-radius: 0.23rem;
+}
+
+.footerLeftSide h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: aliceblue;
+}
+
+.footerLeftSide > p {
+    margin-bottom: 1rem;
+    color: aliceblue;
+}
+
+.footerPhone,
+.footerContacts {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    color: aliceblue;
+}
+
+.footerPhone svg,
+.footerContacts svg {
+    fill: aliceblue;
+}
+
+.footerSocials {
+    display: flex;
+    gap: 1rem;
+}
+
+.footerSocials svg {
+    margin-top: 1rem;
+    width: 40px;
+    transition: fill 200ms, transform 300ms;
+}
+
+.footerSocials svg:hover {
+    fill: aliceblue;
+    transform: scale(1.1);
+}
+
+.footerSocials svg:active {
+    transform: scale(0.9);
+}
+
+@media (max-width: 1000px) and (min-width: 667px) {
+    .footer {
+        grid-template-columns: 6fr 3fr;
+        gap: 1rem;
+    }
+
+    .footerIMG {
+        max-width: 100%;
+        aspect-ratio: 3/4;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 666px) {
+    .footer {
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+    
+    .footerLeftSide > h3,
+    .footerSocials {
+        display: flex;
+        justify-content: center;
+    }
+
+    .footerLeftSide {
+        padding: 1rem;
+    }
+
+    .footerSocials svg {
+        width: 60px;
+    }
+
+    .footerSocials {
+        margin-bottom: 3rem;
+        gap: 2rem;
+    }
+
+    .footerLeftSide p {
+        font-size: 1rem;
+    }
+
+    .footerRightSide {
+        padding: 0;
+    }
+
+    .footerIMG {
+        width: 100%;
+        border-radius: 0;
+        aspect-ratio: 4/4;
+        object-fit: cover;
+        object-position: 50% 90%;
+    }
+
+}

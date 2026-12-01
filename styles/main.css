@@ -36,11 +36,16 @@
 .caption {
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
 
 .captionLinks {
     display: flex;
     gap: 0.5rem;
+}
+
+figcaption p {
+    font-size: clamp(1rem, 1vw, 1.5rem);
 }
 
 .projectLink {
